@@ -19,7 +19,7 @@
     "colyseus": "0.18.9"
   },
   "devDependencies": {
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "tsup": "8.5.1"
   }
 }
